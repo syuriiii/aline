@@ -25,3 +25,12 @@ __pycache__/
 *.env
 dl*.txt
 ids.txt
+# transcrições e legendas (texto dos roteiros da Aline — fora do repositório público)
+*.srt
+*.ass
+chunks*.txt
+*_words.json
+*_relatorio.json
+frases.json
+mapa.md
+large.txt
