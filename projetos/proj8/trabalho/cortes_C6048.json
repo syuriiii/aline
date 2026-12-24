@@ -1,0 +1,42 @@
+{
+ "config": {
+  "formato": "vertical"
+ },
+ "clipes": [
+  {
+   "frase": "F001"
+  },
+  {
+   "frase": "F002"
+  },
+  {
+   "frase": "F003"
+  },
+  {
+   "frase": "F004"
+  },
+  {
+   "frase": "F005",
+   "fim_fixo": 24.74,
+   "nota": "até 'campainha.' — resto refeito no F018"
+  },
+  {
+   "frase": "F018"
+  },
+  {
+   "frase": "F019"
+  },
+  {
+   "frase": "F020"
+  },
+  {
+   "frase": "F021"
+  },
+  {
+   "frase": "F022"
+  },
+  {
+   "frase": "F023"
+  }
+ ]
+}

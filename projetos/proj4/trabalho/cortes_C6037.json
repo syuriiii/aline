@@ -1,0 +1,12 @@
+{"config": {"formato": "vertical"},
+ "clipes": [
+  {"frase": "F001", "texto": "Você está, há muito tempo", "nota": "início na fala da Aline (sem 'Está gravando?')"},
+  {"frase": "F002", "texto": "Há muito tempo que você sofre"},
+  {"frase": "F003", "texto": "para entender o porquê"},
+  {"frase": "F004", "texto": "Eu sou a"},
+  {"frase": "F005", "texto": "empresária, e eu quero falar contigo"},
+  {"frase": "F006", "texto": "tudo tem uma causa"},
+  {"frase": "F007", "texto": "Nós precisamos entender qual é a causa"},
+  {"frase": "F008", "texto": "E eu quero te acolher"},
+  {"frase": "F009", "texto": "E entender que até o teu positivo", "nota": "termina em 'conversar comigo' (sem ruído do fim)"}
+ ]}

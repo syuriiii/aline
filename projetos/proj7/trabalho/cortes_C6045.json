@@ -1,0 +1,22 @@
+{
+ "config": {
+  "formato": "vertical"
+ },
+ "clipes": [
+  {
+   "frase": "F009",
+   "ini_fixo": 24.7,
+   "fim_fixo": 59.36,
+   "nota": "história até 'ela pensava,' (sem fala da equipe depois)"
+  },
+  {
+   "frase": "F030",
+   "ini_fixo": 118.66,
+   "fim_fixo": 120.4,
+   "nota": "o que foi que eu comi?"
+  },
+  {
+   "frase": "F031"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+# mídia (fica fora do git: grande, e os B-rolls do Magnific são licenciados)
+*.mp4
+*.MP4
+*.mov
+*.MOV
+*.mp3
+*.wav
+*.m4a
+*.aac
+*.raw
+*.jpg
+*.png
+*.npy
+# saídas e caches
+out*/
+final*/
+brutos/
+broll*/
+music/
+__pycache__/
+*.pyc
+*.log
+# nunca salvar
+.env
+*.env
+dl*.txt
+ids.txt

@@ -1,0 +1,59 @@
+{
+ "config": {
+  "formato": "vertical"
+ },
+ "clipes": [
+  {
+   "frase": "F032",
+   "ini_fixo": 1.58,
+   "nota": "começa direto no F de Faltavam (sem respiração/silêncio)"
+  },
+  {
+   "frase": "F033",
+   "fim_fixo": 9.66,
+   "max_pausa": 1.0,
+   "nota": "'Aquele ... mês tinha sido diferente.' num pedaço só (sem picotar)"
+  },
+  {
+   "frase": "F035",
+   "fim_fixo": 11.1,
+   "nota": "só 'Dois dias de atraso.'"
+  },
+  {
+   "frase": "F041",
+   "ini_fixo": 26.06,
+   "max_pausa": 0.6,
+   "nota": "'ela já tinha feito as contas...' contínuo (inclui o 'ela' do F040)"
+  },
+  {
+   "frase": "F042"
+  },
+  {
+   "frase": "F043"
+  },
+  {
+   "frase": "F044"
+  },
+  {
+   "frase": "F045"
+  },
+  {
+   "frase": "F046"
+  },
+  {
+   "frase": "F047"
+  },
+  {
+   "frase": "F048"
+  },
+  {
+   "frase": "F049"
+  },
+  {
+   "frase": "F050"
+  },
+  {
+   "frase": "F051"
+  }
+ ]
+}

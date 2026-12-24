@@ -1,0 +1,55 @@
+{
+ "config": {
+  "formato": "vertical"
+ },
+ "clipes": [
+  {
+   "frase": "F029"
+  },
+  {
+   "frase": "F030"
+  },
+  {
+   "frase": "F031"
+  },
+  {
+   "frase": "F032"
+  },
+  {
+   "frase": "F033"
+  },
+  {
+   "frase": "F034"
+  },
+  {
+   "frase": "F035"
+  },
+  {
+   "frase": "F036"
+  },
+  {
+   "frase": "F037"
+  },
+  {
+   "frase": "F038"
+  },
+  {
+   "frase": "F039"
+  },
+  {
+   "frase": "F040"
+  },
+  {
+   "frase": "F041"
+  },
+  {
+   "frase": "F042"
+  },
+  {
+   "frase": "F043"
+  },
+  {
+   "frase": "F044"
+  }
+ ]
+}

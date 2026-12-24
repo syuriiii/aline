@@ -1,0 +1,15 @@
+{"config": {"formato": "vertical"},
+ "clipes": [
+  {"frase": "F010", "texto": "Você está tentando engravidar", "ini_fixo": 3.50, "nota": "início na fala da Aline (sem 'Está gravando... Foi!')"},
+  {"frase": "F011", "texto": "Quem está tentando engravidar"},
+  {"frase": "F012", "texto": "Pode"},
+  {"frase": "F013", "texto": "Não pode? O que comer"},
+  {"frase": "F014", "texto": "Isso eu sei que é um conteúdo"},
+  {"frase": "F015", "texto": "Primeiro ponto, bebida alcoólica"},
+  {"frase": "F016", "texto": "Sim, você precisa evitar"},
+  {"frase": "F017", "texto": "e o glúten"},
+  {"frase": "F018", "texto": "Mas com certeza você já ouviu"},
+  {"frase": "F019", "texto": "Porém, se você tem um processo"},
+  {"frase": "F020", "texto": "isso pode impactar", "pular": [[23, 24]], "nota": "tira o tropeço 'sim, não,'"},
+  {"frase": "F021", "texto": "Nada melhor e nada mais certo"}
+ ]}

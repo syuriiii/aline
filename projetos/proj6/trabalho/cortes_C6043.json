@@ -1,0 +1,46 @@
+{
+ "config": {
+  "formato": "vertical"
+ },
+ "clipes": [
+  {
+   "frase": "F016",
+   "ini_fixo": 2.36,
+   "fim_fixo": 13.36,
+   "nota": "Em 2026 ... Tudo. (sem 'Prova' da equipe)"
+  },
+  {
+   "frase": "F016",
+   "ini_fixo": 13.4,
+   "fim_fixo": 15.55,
+   "nota": "Esse filme, ele"
+  },
+  {
+   "frase": "F016",
+   "ini_fixo": 17.36,
+   "fim_fixo": 29.88,
+   "nota": "retrata ... que ela (pausa longa removida)"
+  },
+  {
+   "frase": "F017"
+  },
+  {
+   "frase": "F018"
+  },
+  {
+   "frase": "F019"
+  },
+  {
+   "frase": "F020"
+  },
+  {
+   "frase": "F021"
+  },
+  {
+   "frase": "F022"
+  },
+  {
+   "frase": "F023"
+  }
+ ]
+}
